@@ -3,7 +3,7 @@ import {Box, Button, Dialog, Menu, MenuItem, Popover, Stack, TextArea, TextInput
 import {useState} from 'react'
 import {VideoSearch} from './VideoSearch'
 import {YoutubeVideoData} from '../utils'
-import {FormField} from 'sanity'
+import {FormField} from './FormField'
 
 export function ActionsMenu(props: {
   apiKey: string
