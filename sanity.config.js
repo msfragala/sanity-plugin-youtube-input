@@ -1,5 +1,5 @@
 import {defineConfig, defineType} from 'sanity'
-import {deskTool} from 'sanity/desk'
+import {structureTool} from 'sanity/structure'
 import {youtubeInput} from './src'
 import vars from './.sanity.json'
 
@@ -9,7 +9,7 @@ export default defineConfig({
   projectId: vars.projectId,
   dataset: vars.dataset,
   plugins: [
-    deskTool(),
+    structureTool(),
     youtubeInput({
       apiKey: vars.googleApiKey,
     }),

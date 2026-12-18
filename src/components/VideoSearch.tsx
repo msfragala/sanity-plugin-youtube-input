@@ -1,11 +1,11 @@
 import {Box, Button, Flex, TextInput} from '@sanity/ui'
 import {KeyboardEvent, useRef, useState} from 'react'
-import {FormField} from 'sanity'
+import {FormField} from './FormField'
 import {YoutubeVideoData, deriveVideoId, fetchVideoData} from '../utils'
 
 export function VideoSearch(props: {apiKey: string; onSubmit: (data: YoutubeVideoData) => void}) {
   const inputRef = useRef<HTMLInputElement>(null)
-  const timeout = useRef<ReturnType<typeof setTimeout>>()
+  const timeout = useRef<ReturnType<typeof setTimeout>>(undefined)
   const [error, setError] = useState<string | null>(null)
 
   function validateInput() {

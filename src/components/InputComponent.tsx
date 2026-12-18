@@ -43,9 +43,3 @@ export function YoutubeInputComponent(props: Props) {
     </Stack>
   )
 }
-
-export function createScopedInputComponent(apiKey: string) {
-  return function ScopedInputComponent(props: YoutubeInputProps) {
-    return <YoutubeInputComponent {...props} apiKey={apiKey} />
-  }
-}

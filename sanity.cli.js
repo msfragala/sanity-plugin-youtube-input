@@ -1,5 +1,5 @@
 import {defineCliConfig} from 'sanity/cli'
-import vars from './sanity.json'
+import vars from './.sanity.json'
 
 export default defineCliConfig({
   api: {
